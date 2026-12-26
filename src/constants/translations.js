@@ -13,16 +13,16 @@ export const translations = {
     },
     hero: {
       welcome: "Hi, I'm",
-      role: "Full-Stack Engineer.",
-      description: "I build robust, high-performance web and mobile applications from end-to-end. Creator of the Bhilal programming language, combining solid system architecture with sleek user experiences.",
+      role: "Product Owner & Full-Stack Engineer.",
+      description: "Product Owner & Full-Stack Engineer. I turn business vision into clear roadmaps and ship high-performance web & mobile products end-to-end. Creator of the Bhilal programming language.",
       viewWork: "View Projects",
       downloadCV: "Download CV"
     },
     about: {
       title: "About me",
       subtitle: "My journey, experience and expertise.",
-      bio1: "Full-Stack & Mobile Developer with a dual background in computer science and financial management. I don't just build apps — I build systems that solve real business problems and generate measurable value. Creator of the Bhilal programming language, available remote worldwide.",
-      bio2: "Expert in the React ecosystem and backend technologies like Node.js and Django, I deliver secure, scalable, and high-performance financial systems from end to end.",
+      bio1: "Product Owner and Full-Stack & Mobile Developer with a dual background in computer science and management. I bridge product strategy and engineering execution to build digital products that solve real business problems and deliver measurable value. Creator of the Bhilal programming language, available remote worldwide.",
+      bio2: "From product discovery, backlog prioritization, and agile delivery to hands-on engineering with React, Node.js, Django, and Laravel, I ship scalable, user-centric products from end to end.",
       experience: "Professional Experience",
       education: "Education",
       present: "Present",
@@ -210,16 +210,16 @@ export const translations = {
     hero: {
       available: "Disponible en freelance & CDI — Remote Worldwide",
       welcome: "Salut, je suis",
-      role: "Full-Stack Engineer.",
-      description: "Je conçois et déploie des applications web et mobiles robustes, évolutives et taillées pour la production. Créateur du langage Bhilal, j'allie architecture système exigeante et interfaces millimétrées.",
+      role: "Product Owner & Développeur Full-Stack.",
+      description: "Product Owner & Développeur Full-Stack. Je transforme la vision métier en roadmap claire et je livre des produits web & mobiles robustes de bout en bout. Créateur du langage Bhilal.",
       viewWork: "Explorer les projets",
       downloadCV: "Télécharger mon CV"
     },
     about: {
       title: "À propos",
       subtitle: "Mon parcours, mon expérience et mon expertise.",
-      bio1: "Développeur Full-Stack & Mobile avec une double formation en informatique et gestion financière. Je ne construis pas juste des applications — je construis des systèmes qui résolvent des problèmes business réels et génèrent de la valeur mesurable. Créateur du langage de programmation Bhilal, disponible en remote worldwide.",
-      bio2: "Expert dans l'écosystème React et les technologies backend comme Node.js et Django, je livre des infrastructures fintech sécurisées et évolutives de bout en bout.",
+      bio1: "Product Owner et Développeur Full-Stack & Mobile avec une double culture informatique et gestion. Je fais le pont entre stratégie produit et exécution technique pour concevoir des produits digitaux qui résolvent de vrais problèmes métier et créent de la valeur mesurable. Créateur du langage Bhilal, disponible en remote worldwide.",
+      bio2: "De la découverte produit (product discovery), la priorisation du backlog et le pilotage agile jusqu'au développement en React, Node.js, Django et Laravel, je livre des produits évolutifs et centrés utilisateur de bout en bout.",
       experience: "Expérience Professionnelle",
       education: "Éducation",
       present: "Présent",

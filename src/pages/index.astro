@@ -9,6 +9,7 @@ import Skills from '../sections/Skills.astro';
 import Projects from '../sections/Projects.astro';
 import Certifications from '../components/Certifications.jsx';
 import Collaborators from '../sections/Collaborators.astro';
+import FAQ from '../sections/FAQ.astro';
 import Contact from '../sections/Contact.astro';
 import { translations } from '../constants/translations';
 
@@ -17,8 +18,8 @@ const footerText = translations[lang].footer.rights;
 ---
 
 <Layout 
-	title="Bhilal CHITOU — Développeur Full-Stack & Mobile | Fintech, React, Node.js" 
-	description="Portfolio de Bhilal CHITOU (7Bhil), Développeur Full-Stack & Mobile et Spécialiste Fintech/Sécurité. Concepteur d'applications React, Node.js, Laravel et du langage Bhilal."
+	title="Bhilal CHITOU — Product Owner & Développeur Full-Stack | 7Bhil" 
+	description="Portfolio officiel de Bhilal CHITOU (7Bhil), Product Owner et Développeur Full-Stack & Mobile au Bénin. Stratégie produit, roadmap agile, React, Node.js, Laravel et créateur du langage Bhilal."
 	lang={lang}
 >
 	<Navbar client:load lang={lang} translations={translations[lang]} />
@@ -31,12 +32,13 @@ const footerText = translations[lang].footer.rights;
 		<Projects lang={lang} />
 		<Certifications client:load t={translations[lang].certifications} />
 		<Collaborators lang={lang} />
+		<FAQ lang={lang} />
 		<Contact lang={lang} />
 	</main>
 	
 	<footer style={{ textAlign: 'center', padding: '2rem', borderTop: '1px solid var(--border-color)', color: 'var(--text-secondary)' }}>
 		<div class="container">
-			<p>&copy; {new Date().getFullYear()} Bhilal CHITOU. {footerText}</p>
+			<p>&copy; {new Date().getFullYear()} Bhilal CHITOU (7Bhil / Bhildollars). {footerText}</p>
 		</div>
 	</footer>
 </Layout>

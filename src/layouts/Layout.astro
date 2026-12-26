@@ -16,8 +16,8 @@ const {
 } = Astro.props;
 
 const defaultDescription = lang === 'en'
-	? "Portfolio of Bhilal CHITOU (7Bhil) — Full-Stack & Mobile Engineer, Fintech & Systems Specialist. React, React Native, Node.js, Laravel & Creator of Language Bhilal."
-	: "Portfolio de Bhilal CHITOU (7Bhil) — Développeur Full-Stack & Mobile, Spécialiste Fintech & Sécurité. Concepteur d'applications React, Node.js, Laravel et du langage Bhilal.";
+	? "Bhilal CHITOU (7Bhil) — Product Owner & Full-Stack Engineer in Benin. Product discovery, agile roadmaps, React, Node.js, Laravel & creator of the Bhilal programming language."
+	: "Bhilal CHITOU (7Bhil) — Product Owner & Développeur Full-Stack au Bénin. Stratégie produit, roadmap agile, React, Node.js, Laravel et créateur du langage Bhilal.";
 
 const description = propDescription || defaultDescription;
 
@@ -40,10 +40,10 @@ const structuredData = [
 		"@type": "Person",
 		"@id": "https://7bhil.vercel.app/#person",
 		"name": "Bhilal CHITOU",
-		"alternateName": ["7Bhil", "Chitou Bhilal", "Bhilal"],
+		"alternateName": ["Bhilal", "Chitou", "CHITOU", "Bhilal Chitou", "Chitou Bhilal", "7Bhil", "Bhildollars", "Bhilal Bhildollars", "Mouhamed Bhilal CHITOU", "Chitou Mouhamed Bhilal Alade"],
 		"url": "https://7bhil.vercel.app/",
 		"image": "https://7bhil.vercel.app/pro.webp",
-		"jobTitle": lang === 'en' ? "Full-Stack & Mobile Engineer | Fintech & Systems Specialist" : "Spécialiste Fintech & Sécurité | Développeur Full-Stack & Mobile",
+		"jobTitle": lang === 'en' ? "Product Owner & Full-Stack Engineer" : "Product Owner & Développeur Full-Stack",
 		"description": description,
 		"knowsLanguage": ["fr", "en"],
 		"address": {
@@ -59,31 +59,38 @@ const structuredData = [
 			"https://gitlab.com/7Bhil"
 		],
 		"knowsAbout": [
-			"Fintech",
-			"Cybersecurity",
-			"Cybersécurité",
+			"Product Ownership",
+			"Product Management",
+			"Agile / Scrum",
+			"Product Discovery",
+			"Roadmap Strategy",
+			"User Stories & Backlog Management",
+			"Full-Stack Development",
 			"React",
 			"React Native",
 			"Node.js",
 			"Django",
 			"Laravel",
 			"Bhilal Programming Language",
-			"Mobile Money",
-			"Payment Systems",
 			"JavaScript",
 			"TypeScript",
 			"Python",
 			"Go",
-			"Full-Stack Development"
+			"Next.js",
+			"NestJS",
+			"Cybersecurity",
+			"OWASP",
+			"PWA",
+			"Mobile Money"
 		],
 		"hasOccupation": {
 			"@type": "Occupation",
-			"name": lang === 'en' ? "Full-Stack Engineer & Fintech Specialist" : "Spécialiste Fintech & Sécurité / Développeur Full-Stack",
+			"name": lang === 'en' ? "Product Owner & Full-Stack Engineer" : "Product Owner & Développeur Full-Stack",
 			"occupationLocation": {
 				"@type": "Country",
 				"name": "Benin"
 			},
-			"skills": "React, React Native, Node.js, Django, Laravel, Go, Cybersécurité, Mobile Money, REST APIs, PWA"
+			"skills": "Product Management, Agile, Scrum, Product Discovery, Roadmap, React, React Native, Node.js, Django, Laravel, Go, REST APIs, PWA"
 		},
 		"alumniOf": {
 			"@type": "EducationalOrganization",
@@ -95,7 +102,7 @@ const structuredData = [
 		"@type": "WebSite",
 		"@id": "https://7bhil.vercel.app/#website",
 		"url": "https://7bhil.vercel.app/",
-		"name": "7Bhil — Bhilal CHITOU Portfolio",
+		"name": "Bhilal CHITOU — 7Bhil",
 		"description": description,
 		"author": {
 			"@id": "https://7bhil.vercel.app/#person"
@@ -193,7 +200,7 @@ const structuredData = [
 		<title>{title}</title>
 		<meta name="description" content={description} />
 		<meta name="author" content="Bhilal CHITOU" />
-		<meta name="keywords" content="Bhilal CHITOU, 7Bhil, Spécialiste Fintech, Cybersécurité, Langage Bhilal, Solutions Fintech, Remote worldwide, développeur remote Afrique, Parakou, Bénin, React, React Native, Node.js, Django, Laravel, sécurité informatique, Mobile Money" />
+		<meta name="keywords" content="Bhilal, Bhilal CHITOU, CHITOU, Chitou Bhilal, 7Bhil, Bhildollars, Mouhamed Bhilal CHITOU, dev béninois, développeur béninois, talent d'Afrique, talent tech Afrique, tech Bénin, Product Owner, Product Owner Bénin, Product Owner Afrique, Product Owner Freelance, Technical Product Owner, Product Manager Afrique, Gestion de produit, Agile, Scrum, Développeur Full-Stack Bénin, Développeur Cotonou, Développeur Web Parakou, Développeur Porto-Novo, Développeur Mobile Bénin, Ingénieur informatique Bénin, Langage Bhilal, Remote worldwide, Parakou, Porto-Novo, Cotonou, Bénin, Afrique de l'Ouest, React, React Native, Next.js, Node.js, NestJS, Django, Laravel, TypeScript, Python, Go, PWA" />
 		
 		<!-- Robot Directives for Search Engines & AI Bots -->
 		{isAdminPage ? (
@@ -210,7 +217,7 @@ const structuredData = [
 
 		<!-- Open Graph / Facebook / WhatsApp -->
 		<meta property="og:type" content="website" />
-		<meta property="og:site_name" content="7Bhil — Bhilal CHITOU" />
+		<meta property="og:site_name" content="Bhilal CHITOU — 7Bhil" />
 		<meta property="og:locale" content={ogLocale} />
 		<meta property="og:title" content={title} />
 		<meta property="og:description" content={description} />
@@ -218,7 +225,7 @@ const structuredData = [
 		<meta property="og:image" content="https://7bhil.vercel.app/og-image.png" />
 		<meta property="og:image:width" content="1200" />
 		<meta property="og:image:height" content="630" />
-		<meta property="og:image:alt" content="Bhilal CHITOU — Spécialiste Fintech & Sécurité" />
+		<meta property="og:image:alt" content="Bhilal CHITOU — Product Owner & Développeur Full-Stack" />
 
 		<!-- Twitter Cards -->
 		<meta name="twitter:card" content="summary_large_image" />

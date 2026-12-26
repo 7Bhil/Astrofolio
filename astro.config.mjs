@@ -17,9 +17,9 @@ export default defineConfig({
     registerType: 'autoUpdate',
     injectRegister: 'auto',
     manifest: {
-      name: '7Bhil',
+      name: 'Bhilal CHITOU — 7Bhil',
       short_name: '7Bhil',
-      description: 'Portfolio de Bhilal CHITOU, Spécialiste Fintech & Sécurité',
+      description: 'Portfolio de Bhilal CHITOU, Product Owner & Développeur Full-Stack',
       theme_color: '#0f172a',
       background_color: '#020617',
       display: 'standalone',

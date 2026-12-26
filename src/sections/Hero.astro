@@ -8,8 +8,8 @@ const t = getTranslations(lang);
 const cvFile = lang === 'en' ? '/CV_CHITOU_Bhilal_EN.pdf' : '/CV_CHITOU_Bhilal_FR.pdf';
 const cvName = lang === 'en' ? 'CV_CHITOU_Bhilal_EN.pdf' : 'CV_CHITOU_Bhilal_FR.pdf';
 const heroPitch = lang === 'en'
-  ? 'I build robust, high-performance web and mobile applications from end-to-end. Creator of the Bhilal programming language, combining solid system architecture with sleek user experiences.'
-  : 'Je conçois et déploie des applications web et mobiles robustes, évolutives et taillées pour la production. Créateur du langage Bhilal, j\'allie architecture système exigeante et interfaces millimétrées.';
+  ? 'Product Owner & Full-Stack Engineer. I turn business vision into clear roadmaps and ship high-performance web & mobile products end-to-end. Creator of the Bhilal programming language.'
+  : 'Product Owner & Développeur Full-Stack. Je transforme la vision métier en roadmap claire et je livre des produits web & mobiles robustes de bout en bout. Créateur du langage Bhilal.';
 const heroPrimaryCta = lang === 'en' ? 'Book a Free 20m Audit' : 'Cadrer mon projet en 24h';
 const heroSecondaryCta = lang === 'en' ? 'Download CV' : 'Télécharger le CV';
 const heroGuarantee = lang === 'en'
@@ -42,7 +42,7 @@ const heroGuarantee = lang === 'en'
       <h1 class="hero-title">
         {t('hero.welcome')} <span class="text-accent">Bhilal CHITOU</span>
         <br />
-        <span class="typewriter-text" data-text={t('hero.role')}></span><span class="typewriter-cursor">|</span>
+        <span class="typewriter-text" data-text={t('hero.role')}>{t('hero.role')}</span><span class="typewriter-cursor">|</span>
       </h1>
       
       <p class="hero-description">
@@ -87,7 +87,7 @@ const heroGuarantee = lang === 'en'
             <source srcset="/pro.webp" type="image/webp" />
             <img
               src="/pro.png"
-              alt="Bhilal CHITOU"
+              alt={lang === 'en' ? 'Bhilal CHITOU — Product Owner & Full-Stack Engineer' : 'Bhilal CHITOU — Product Owner & Développeur Full-Stack'}
               class="profile-img"
               width="400"
               height="400"
