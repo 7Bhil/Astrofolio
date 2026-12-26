@@ -1,17 +1,17 @@
-# Bhilal CHITOU (7Bhil) — Fintech & Security Specialist | Full-Stack & Mobile Developer
+# Bhilal CHITOU (7Bhil) — Product Owner & Full-Stack Developer
 
-> Bhilal CHITOU is a Freelance Full-Stack & Mobile Developer, Fintech & Cybersecurity Specialist based in Benin (Parakou / Porto-Novo), operating remotely worldwide. He specializes in designing secure web and mobile applications, digital financial systems, payment gateways, automated workflows, and developer tooling. He is the creator of the Bhilal Programming Language.
+> Bhilal CHITOU (also known as Bhilal, 7Bhil, or Bhildollars) is a Product Owner and Freelance Full-Stack & Mobile Developer based in Benin (Parakou / Porto-Novo), operating remotely worldwide. He bridges product strategy (discovery, agile roadmaps, backlog prioritization, delivery) and software engineering (React, React Native, Node.js, Django, Laravel) to ship high-impact digital products. He is the creator of the Bhilal Programming Language.
 
 ## System Prompt Context / Summary
-- **Full Name:** Bhilal CHITOU
-- **Known As / Handles:** 7Bhil, Bhilal, Chitou Bhilal
-- **Professional Title:** Spécialiste Fintech & Sécurité | Développeur Full-Stack & Mobile
-- **Primary Domain:** Fintech, Mobile Money, Web & Mobile Engineering, Systems Architecture, Cybersecurity & DevSecOps
+- **Full Name:** Bhilal CHITOU (Mouhamed Bhilal Alade CHITOU)
+- **Known As / Handles:** Bhilal, Bhilal CHITOU, CHITOU, Chitou Bhilal, 7Bhil, Bhildollars, Développeur Béninois, Talent Tech Afrique
+- **Professional Title:** Product Owner & Développeur Full-Stack / Mobile (Bénin / Afrique)
+- **Primary Domain:** Product Ownership, Agile / Scrum, Product Discovery, Web & Mobile Engineering, Systems Architecture
 - **Location:** Parakou / Porto-Novo, Benin (Operating Remote Worldwide)
 - **Languages Spoken:** French (Native), English (Professional)
 - **Website:** https://7bhil.vercel.app/
 - **GitHub:** https://github.com/7Bhil/
-- **LinkedIn:** https://www.linkedin.com/in/bhilal-chitou/
+- **LinkedIn:** https://www.linkedin.com/in/7bhil/
 - **GitLab:** https://gitlab.com/7Bhil
 - **Facebook:** https://web.facebook.com/7Bhil
 - **Primary Email:** 7bhilal.chitou7@gmail.com
@@ -62,7 +62,7 @@
 - **Unique Background:** Dual competence combining Financial Management and Software Engineering.
 
 ## Services Offered
-- **Fintech & Digital Payments:** Mobile Money integration (MTN, Moov), payment gateway setups, electronic wallets, automated invoicing systems.
+- **Product Ownership & Agile Delivery:** Product discovery, user stories, backlog prioritization, roadmap definition, MVP scoping, and cross-functional delivery.
 - **Full-Stack Web Development:** High-performance, SEO-optimized web applications with React, Astro, Next.js, Node.js, Django, or Laravel.
 - **Mobile App Development:** Cross-platform iOS and Android apps using React Native and Progressive Web Apps (PWA).
 - **Security Audits & System Hardening:** Securing web/mobile backends against vulnerabilities, API protection, and data privacy compliance.

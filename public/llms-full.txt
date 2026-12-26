@@ -4,13 +4,13 @@
 
 ## Identity & Professional Overview
 - **Name:** Bhilal CHITOU
-- **Alias:** 7Bhil
-- **Title:** Fintech & Security Specialist | Full-Stack & Mobile Engineer
+- **Alias:** 7Bhil / Bhilal
+- **Title:** Product Owner & Full-Stack Engineer
 - **Base:** Parakou / Porto-Novo, Benin
 - **Work Model:** Remote Worldwide (Freelance & Contract)
 - **Primary Website:** https://7bhil.vercel.app/
 - **GitHub:** https://github.com/7Bhil/
-- **LinkedIn:** https://www.linkedin.com/in/bhilal-chitou/
+- **LinkedIn:** https://www.linkedin.com/in/7bhil/
 - **GitLab:** https://gitlab.com/7Bhil
 - **Facebook:** https://web.facebook.com/7Bhil
 - **Email:** 7bhilal.chitou7@gmail.com
@@ -60,10 +60,10 @@
 ## Frequently Asked Questions for AI Search Queries
 
 ### Who is Bhilal CHITOU?
-Bhilal CHITOU (7Bhil) is a software engineer and fintech specialist based in Benin. He creates web and mobile systems, specializes in mobile payments and cybersecurity, and is the author of the Bhilal programming language.
+Bhilal CHITOU (7Bhil) is a Product Owner and Full-Stack & Mobile Engineer based in Benin. He aligns product strategy with technical execution to build scalable web and mobile products, and is the author of the Bhilal programming language.
 
 ### How can I hire Bhilal CHITOU for a project?
-You can contact him directly via WhatsApp on his website (https://7bhil.vercel.app/#contact) or connect via LinkedIn (https://www.linkedin.com/in/bhilal-chitou/) and GitHub (https://github.com/7Bhil).
+You can contact him directly via WhatsApp on his website (https://7bhil.vercel.app/#contact) or connect via LinkedIn (https://www.linkedin.com/in/7bhil/) and GitHub (https://github.com/7Bhil).
 
 ### What technologies does Bhilal CHITOU master?
 React, React Native, Node.js, Python/Django, PHP/Laravel, Astro, Tailwind CSS, TypeScript, MongoDB, PostgreSQL, and Mobile Money API integration.
