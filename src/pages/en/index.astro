@@ -9,7 +9,6 @@ import Skills from '../../sections/Skills.astro';
 import Projects from '../../sections/Projects.astro';
 import Certifications from '../../components/Certifications.jsx';
 import Collaborators from '../../sections/Collaborators.astro';
-import FAQ from '../../sections/FAQ.astro';
 import Contact from '../../sections/Contact.astro';
 import { translations } from '../../constants/translations';
 
@@ -32,7 +31,6 @@ const footerText = translations[lang].footer.rights;
 		<Projects lang={lang} />
 		<Certifications client:load t={translations[lang].certifications} />
 		<Collaborators lang={lang} />
-		<FAQ lang={lang} />
 		<Contact lang={lang} />
 	</main>
 	
